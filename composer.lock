@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "fe8064349effd59f96610a3ec37df586",
+    "content-hash": "ba99c3d78d6ed49613c79eab63f00bbf",
     "packages": [
         {
             "name": "adbario/php-dot-notation",
@@ -115,16 +115,16 @@
         },
         {
             "name": "appwrite/appwrite",
-            "version": "22.0.0",
+            "version": "24.1.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/appwrite/sdk-for-php.git",
-                "reference": "38546dd7193c6cc3af26193fdb3da3f8677eaef5"
+                "reference": "dcb3550a3332de1c1665a015a09e9c73ff515e4f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/appwrite/sdk-for-php/zipball/38546dd7193c6cc3af26193fdb3da3f8677eaef5",
-                "reference": "38546dd7193c6cc3af26193fdb3da3f8677eaef5",
+                "url": "https://api.github.com/repos/appwrite/sdk-for-php/zipball/dcb3550a3332de1c1665a015a09e9c73ff515e4f",
+                "reference": "dcb3550a3332de1c1665a015a09e9c73ff515e4f",
                 "shasum": ""
             },
             "require": {
@@ -150,10 +150,10 @@
             "support": {
                 "email": "team@appwrite.io",
                 "issues": "https://github.com/appwrite/sdk-for-php/issues",
-                "source": "https://github.com/appwrite/sdk-for-php/tree/22.0.0",
+                "source": "https://github.com/appwrite/sdk-for-php/tree/24.1.0",
                 "url": "https://appwrite.io/support"
             },
-            "time": "2026-04-03T16:21:08+00:00"
+            "time": "2026-05-20T09:37:03+00:00"
         },
         {
             "name": "cakephp/authorization",
